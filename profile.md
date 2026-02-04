@@ -8,3 +8,5 @@ From this course, I hope to build a strong foundation in programming and improve
 
 A Fun Fact About Yourself:
 I like asking questions until a concept makes complete sense to me, and I don’t give up easily when solving a problem 
+
+I love to code in python 
